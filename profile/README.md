@@ -34,5 +34,5 @@ EAIS LAB（EdgeAI-2000）关注边缘智能，研究方向包括多智能体协�
 
 ## 系统开发
 
-- [FIRST-MCU](https://github.com/EdgeAI-2000/FIRST-MCU)：面向微控制器的模型搜索实验，在 RAM 和 Flash 约束下评估候选模型，并用 stedgeai 面向 STM32 检查资源占用。
+- [FIRST-MCU](https://github.com/EdgeAI-2000/FIRST-MCU)：面向 MCU 的模型自动定制部署平台，包含基于多智能体的模型架构搜索、面向图像/时序/语音等任务的统一训练、ONNX 导出，以及基于 RAM/Flash 约束的 STM32 部署评估与自动烧录部署。
 - [multi-uav-3dgs](https://github.com/EdgeAI-2000/multi-uav-3dgs)：多无人机协同 3DGS 重建，包括照片选择、协同建图和反馈补拍。
